@@ -20,6 +20,9 @@
 
 - 💡 **Claude AI** → per programar, automatitzar tasques amb agents i també té mòduls d'Excel, Word i PowerPoint
 - 🚀 **Gemini** → per programar i automatitzar tasques amb agents
+- 🧠 **ChatGPT** → per programar i automatitzar tasques amb agents
+- 🧩 **Cursor** → per programar
+- 🛰️ **Antigravity** → per programar
 
 ---
 
@@ -33,6 +36,7 @@
 - ✉️ **Automatitzar l'enviament de correus**
 - 🌍 **Traduir trucades a l'espanyol i al català**
 - 📲 **Automatitzar l'enviament de WhatsApp i SMS**
+- 📍 **Localitzar taller més proper**
 
 ---
 
